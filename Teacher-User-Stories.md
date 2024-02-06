@@ -1,6 +1,6 @@
 ## Initial Account Setup
 
-As a teacher I should get an account automatically upon first system boot. To get secure credentials I have to specifie by me in the main configuration file. Where is the main file and which fields to add or modify should be written in the main Readme file bundled with the deployment package.
+As a teacher, I should automatically receive an account upon the system's first boot. To obtain secure credentials, I must specify them in the main configuration file. The location of this main file and the fields that need to be added or modified should be detailed in the main Readme.md file included with the deployment package.
 
 ## Logging In
 
