@@ -1,0 +1,19 @@
+## Registering an Account
+
+As a student, I would like to be able to create a new account in the Online Judge (OJ) system to keep track of my work on a programming course. When I go to the main page of the OJ system, I should see a clearly visible 'Register' button at the top. Upon clicking this button, the system should navigate to a separate registration page containing a form. This form should request my email address and password (entered twice for confirmation), along with a non-invasive captcha to solve. If all information is correctly specified, an account should be created with this information. In the case of an error, fields with incorrect data should be highlighted, accompanied by an explanation of what needs to be fixed. For example, if the domain name of the email address is invalid (not from the university), the email field should be highlighted with a message instructing to use only a university address. Upon successful registration, I should be redirected back to the main page.
+
+## Logging In
+
+As a student, I need to log into the Online Judge (OJ) system to access and participate in programming exercises. When I visit the main page of the OJ system, I should easily find the 'Login' button, ideally near the 'Register' button for convenience. Upon clicking the 'Login' button, the system should direct me to a login page. This page should require me to enter my university email address and password. After inputting my credentials, I expect a straightforward process to access my account, without any unnecessary steps. If my login attempt fails, for example, due to an incorrect password or email, the system should clearly indicate which field is incorrect and provide a helpful message on how to resolve the issue in a secure way. Once my credentials are correctly entered and verified, I should be redirected to the main page of the OJ system, where I can view all the programming exercises.
+
+## Submitting Solutions
+
+As a student using the Online Judge (OJ) system, it's crucial for me to submit solutions to programming problems for assessment and learning. When I log into the OJ system, I expect to easily find a list of problems I can work on. Upon selecting a problem, I should be taken to a page where the problem is described in detail, including specific requirements, constraints, and examples.
+
+On the same page as the problem description, there should be a submission interface. This design ensures that I can reference the problem details and submit my solution without needing to navigate between different pages. The submission interface should allow me to paste my code directly into a text box. It's important that this interface supports various programming languages and lets me specify which language my solution is in.
+
+After submitting my solution via this integrated interface, I anticipate immediate processing and feedback from the system. The feedback should inform me if my solution is correct, failed to compile, failed to run, or produces an incorrect output. This immediate and specific feedback is vital for understanding my mistakes and enhancing my coding skills.
+
+## Viewing Submissions
+
+As a student using the Online Judge (OJ) system, I need the ability to view my own submissions and their outcomes. This feature is essential for tracking my progress and learning from past attempts. After logging in, I should have access to a personal dashboard or section where I can see a list of all the problems I have attempted, along with my submissions for each. This list should include information such as the submission time, the status of each attempt (e.g., correct, incorrect, compilation error), and feedback from the system. It's important that I can only view my own submissions and not those of other students, to maintain privacy and academic integrity.
