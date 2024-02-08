@@ -2,7 +2,7 @@
 
 ### Interviews
 
-* [Development-Notes](https://github.com/toksaitov/com-430-course-project/wiki/Development-Notes)
+* [Development Notes](https://github.com/toksaitov/com-430-course-project/wiki/Development-Notes)
 
 ### Drafts of User Stories
 
